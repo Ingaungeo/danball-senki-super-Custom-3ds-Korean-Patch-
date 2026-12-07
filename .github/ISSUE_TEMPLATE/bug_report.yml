@@ -1,0 +1,82 @@
+name: 오류 / 오역 제보
+description: 멈춤, 진행 불가, 글자 깨짐, 창 밖으로 넘치는 글자, 오역, 번역 안 된 곳 등을 알려 주세요.
+title: "[v1.00] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        골판지 전기W 슈퍼커스텀 한글 패치 오류 제보 양식입니다.
+        PC용 Azahar/AzaharPlus에서 세이브 불러오기나 일부 장소의 세이브에서 멈추는 문제는 원본 게임에서도 생기는 에뮬레이터 문제입니다(릴리스 설명의 「알려진 문제」 참고).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 종류
+      options:
+        - 멈춤 / 진행 불가
+        - 글자 깨짐 / 이상한 글자
+        - 글자가 창 밖으로 넘침 / 잘림
+        - 오역 / 어색한 번역
+        - 번역 안 된 곳 (일본어가 남아 있음)
+        - 이름 입력 / 패스워드 입력
+        - 패처 실행 오류 (Patch.bat)
+        - 기타
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 패치 버전
+      placeholder: 예) v1.00
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 실행 환경
+      options:
+        - 3DS 실기 (Luma3DS)
+        - Azahar / AzaharPlus (PC)
+        - Azahar / AzaharPlus (안드로이드)
+        - 기타
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 에뮬레이터 버전 / 기기
+      placeholder: 예) AzaharPlus 2125 (Windows), AYN Thor, New 3DS LL 등
+  - type: dropdown
+    id: update
+    attributes:
+      label: v1.3.0 업데이트 설치 여부
+      options:
+        - 설치함
+        - 설치 안 함 (v0.2.0)
+        - 모름
+  - type: textarea
+    id: where
+    attributes:
+      label: 발생한 장면
+      description: 몇 장인지, 장소, 대화 상대, 메뉴 이름, 직전에 한 행동 등을 최대한 자세히 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 내용
+      description: 무엇이 문제인지 적어 주세요. 오역이라면 어떻게 고치면 좋을지도 적어 주세요. 패처 오류라면 창에 나온 ERROR 문구를 그대로 붙여 넣어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: 스크린샷
+      description: 이미지를 이 칸에 끌어다 놓으면 첨부됩니다. 위·아래 화면이 모두 보이면 찾기 쉽습니다.
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 확인
+      options:
+        - label: 원본 게임 파일(.cia, .3ds 등)이나 다운로드 링크는 올리지 않았습니다.
+          required: true
