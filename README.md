@@ -2,7 +2,7 @@
 
 ダンボール戦機W 超カスタム (3DS, CTR-P-BDWJ, 타이틀 ID `00040000000DCA00`) 한국어 번역 패치입니다.
 
-**최신 버전: v1.02**: [Releases](../../releases) 에서 받아 주세요.
+**최신 버전: v1.03**: [Releases](../../releases) 에서 받아 주세요.
 
 ## 번역 범위
 - 모든 대사, 컷신 자막, 메뉴·설명 문구, 미션 설명, 도움말 텍스트
@@ -41,6 +41,9 @@
 [Issues](../../issues/new/choose) 에서 「오류 제보」 양식으로 남겨 주세요. 화면 사진이 있으면 큰 도움이 됩니다.
 
 ## 변경 내역
+### v1.03
+- 3DS 실기(Luma3DS)에서 이름·패스워드에 한글을 입력하면 ARM 오류(An exception occurred)로 멈추던 문제 수정 (Luma의 LayeredFS 코드와 한글 입력 코드가 같은 자리를 쓰던 문제)
+
 ### v1.02
 - 한글 글꼴을 픽셀 글꼴 [갈무리](https://github.com/quiple/galmuri)(Galmuri11)로 교체: 대사창·메뉴 글자가 깨져 보이던 문제 개선
 - 작은 그림 라벨(스피드 랭크·속성·무게·위력 등)을 Galmuri7로 다시 그려 또박또박 보이게 수정
@@ -65,6 +68,11 @@
 - [ctrtool](https://github.com/3DSGuy/Project_CTR) (Project_CTR)
 - 3dstool (MIT)
 - xdelta3 3.0.11 (GPL, 소스 동봉)
+
+## 사용한 글꼴
+- [갈무리](https://github.com/quiple/galmuri) v2.40.4 (Galmuri11, Galmuri7), © 2019-2025 Lee Minseo (quiple), SIL Open Font License 1.1
+
+이 패치는 팬 번역이며, 원작의 권리는 LEVEL-5 에 있습니다.
 
 ## 사용한 글꼴
 - [갈무리](https://github.com/quiple/galmuri) v2.40.4 (Galmuri11, Galmuri7), © 2019-2025 Lee Minseo (quiple), SIL Open Font License 1.1
