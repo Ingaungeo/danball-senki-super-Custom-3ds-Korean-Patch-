@@ -126,8 +126,3 @@ SD 카드의 `luma\titles\00040000000DCA00` 폴더(Azahar는 mods 폴더의 `000
 - [갈무리](https://github.com/quiple/galmuri) v2.40.4 (Galmuri11, Galmuri9, Galmuri7), © 2019-2025 Lee Minseo (quiple), SIL Open Font License 1.1
 
 이 패치는 팬 번역이며, 원작의 권리는 LEVEL-5 에 있습니다.
-
-## 사용한 글꼴
-- [갈무리](https://github.com/quiple/galmuri) v2.40.4 (Galmuri11, Galmuri7), © 2019-2025 Lee Minseo (quiple), SIL Open Font License 1.1
-
-이 패치는 팬 번역이며, 원작의 권리는 LEVEL-5 에 있습니다.
